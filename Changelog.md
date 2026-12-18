@@ -1,5 +1,6 @@
 # Change history
 
+* **Version 1.0.10.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.9.0 (2026-12-18)** : Updated the NuGet packages and moved to Net 11.0.
 * **Version 1.0.8.0 (2026-08-13)** : Updated NuGet packages, moved to Net 10.0, published the setup content self contained, added a test project, fixed the cross thread access to the calendar week text box, fixed the encoding of the setup script.
 * **Version 1.0.7.0 (2025-01-07)** : Updated Nuget packages, added audit mode, moved to Net9.0.
