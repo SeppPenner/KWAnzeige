@@ -63,7 +63,7 @@ dotnet build src/KWAnzeige.sln -c Release
 dotnet test src/KWAnzeige.sln -c Release
 ```
 
-- Single target framework `net10.0-windows` in both projects, no multi-targeting.
+- Single target framework `net11.0-windows` in both projects, no multi-targeting.
   `RuntimeIdentifiers` is `win-x64` in the application, because the publish for the installer is a
   win-x64 publish.
 - All build properties live directly in the two `.csproj` files and are duplicated there. There is
